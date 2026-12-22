@@ -1,0 +1,22 @@
+feature,area,priority,original,clone,notes
+Varias novelas,biblioteca,must,yes,yes,
+Capítulos y escenas con resumen,plan,must,yes,yes,
+Vistas de cuadrícula y matriz,plan,must,yes,yes,columnas escaleta y matriz
+Reordenar escenas,plan,must,yes,yes,arrastrar o botones
+Base de datos del mundo,enciclopedia,must,yes,yes,
+Detección de menciones en el texto,enciclopedia,must,yes,yes,por verificar en el original
+Cambios de una ficha a lo largo de la historia,enciclopedia,should,yes,yes,por verificar en el original
+Fichas compartidas entre libros de una serie,enciclopedia,should,yes,no,
+Editor del manuscrito,escritura,must,yes,partial,texto simple sin negrita ni cursiva
+Prosa a partir de indicaciones,escritura,must,yes,yes,
+Ampliar reescribir y acortar selección,escritura,must,yes,yes,
+Resumen de escena con IA,escritura,should,yes,yes,
+Extracción de personajes con IA,enciclopedia,should,yes,yes,
+Instrucciones de IA editables,IA,should,yes,yes,
+Clave de IA propia,IA,must,yes,partial,solo Anthropic
+Conversación con contexto de la novela,taller,must,yes,yes,
+Estadísticas del manuscrito,revisión,should,yes,yes,
+Exportar manuscrito,exportación,must,yes,yes,Word y Markdown; por verificar en el original
+Importar manuscrito existente,importación,should,yes,no,por verificar en el original
+Sincronización entre dispositivos,cuenta,should,yes,no,requiere servidor
+Equipos y colaboración,cuenta,could,yes,no,
